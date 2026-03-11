@@ -1,8 +1,10 @@
-# Hi, I'm Ahmed Essam
+# Hi, I'm Ahmed Said
 
-Senior software engineer with 8+ years of experience in the Apple ecosystem (Swift, SwiftUI, macOS, iOS).
+Staff software engineer and former founder. 15+ years building software across mobile, systems, and AI.
 
-Passionate about building from first principles — browsers, terminals, LLMs, parsers, and developer tools.
+Currently focused on applied intelligent systems, developer tooling, and AI-assisted workflows. Previously worked on mobile SDKs, crash reporting infrastructure, and distributed UI automation platforms. Founded and led a product-focused startup shipping consumer apps across iOS and Android.
+
+I build from first principles — browsers, terminals, LLMs, parsers, and developer tools.
 
 ## Disclaimer
 
